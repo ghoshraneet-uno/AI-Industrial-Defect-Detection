@@ -1,8 +1,0 @@
-streamlit
-ultralytics
-opencv-python
-pillow
-numpy
-pandas
-plotly
-reportlab
